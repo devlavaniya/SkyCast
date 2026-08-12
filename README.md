@@ -2,7 +2,7 @@
 
 A modern weather dashboard built with React, Vite, TanStack Query, Tailwind CSS, and Recharts. This repository is a beginner-friendly example of a weather application that fetches weather data from an API, displays current conditions, hourly forecasts, and saves favorite cities.
 
-> Project URL: [Add your app or demo link here](https://example.com)
+> Project URL: [live demo link here]([https://example.com](https://sky-cast-dev.vercel.app/))
 
 ## What this project includes
 
